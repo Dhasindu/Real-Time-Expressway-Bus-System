@@ -1,0 +1,212 @@
+SeatReservationpsnger.css
+
+/* revervation heading */
+
+.outer-box {
+    height: auto;
+  }
+  
+
+  .inner-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background-image: linear-gradient(200deg,#ae02ff 30%,#181e76 100%);
+    height: 110%;
+    width: 100%;
+  }
+  
+  .inner-box .text-box {
+    font-size: 50px;
+    font-family: 'Lucida Sans', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    color: #ffae02;
+    justify-content: center;
+  }
+  .main-img-box .seat-bus-img{
+    margin-top: 50px;
+  }
+
+  .main-img-box .seat-bus-img img {
+    width:105%;
+     
+  }
+
+  /*  form css styling */
+
+.form-box-outer{
+    margin-top: 60px;
+}
+.form-box {
+    background-color: rgba(255, 255, 255, 0.8); /* White with 80% opacity */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.8);
+    max-width: 650px;
+
+    margin: 50px auto;
+}
+
+
+
+
+/* Form input and button styling */
+.form-control, .btn {
+    border-radius: 5px;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* media query for form */
+
+@media screen and (max-width: 992) {
+    .form-box-outer{
+        margin-top: 30px;
+    }
+    .seatinnerbox{
+        margin-top:0px;
+        
+    }
+
+    .form-box {
+        background-color: rgba(255, 255, 255, 0.8); /* White with 80% opacity */
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.8);
+        max-width:100%;
+
+    }
+}
+
+
+@media screen and (max-width: 561) {
+
+    .form-box {
+        margin: 10px auto;
+    }
+}
+
+
+/*  footer styles */
+footer {
+    background-image: linear-gradient(150deg,#ae02ff 0%,#181e76 100%);
+
+    color: #ffffff;
+  }
+  
+  #footer-copyright {
+    background-color: rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Button colors */
+  #facebook {
+    background-color: #3b5998;
+  }
+  
+  #twitter {
+    background-color: #55acee;
+  }
+  
+  #google {
+    background-color: #dd4b39;
+  }
+  
+  #instagram {
+    background-color: #ac2bac;
+  }
+  
+  #linkedin {
+    background-color: #0082ca;
+  }
+  
+  #github {
+    background-color: #333333;
+  }
+
+  #footer-info{
+    font-size: 19px;
+    font-weight: bold;
+    color: #ffae02;
+}
+
+.footer-textcp{
+    background-color: rgba(0, 0, 0, 0.2);
+}
+  
+
+/* error  validation */
+.error-session{
+  text-align: center;
+  font-weight: bold;
+  color: rgb(234, 54, 54);
+  font-size: 15px;
+  border-radius:0px;
+  display:block;
+  box-shadow: 2px 5px 8px #de1f28;
+}
+
+/* pop Over box */
+#myModal{
+  margin: 110px auto;
+  
+}
+
+.modal-dialog{
+  width: 400px;
+}
+
+.modal-title{
+  color:rgb(40, 141, 40);
+}
+
+.modal-dialog .modal-content .modal-header h4{
+  text-align: justify;
+}
+.modal-content .modal-body{
+   height: 350px;
+
+}
+.modal-content .modal-body{
+  margin: auto;
+
+}
+.modal-content .modal-body img{
+  width: 250px;
+  margin-left: 40px;
+}
+
+.modal-body .modal-text{
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.modal-body .seat-details{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: bold;
+}
+.seat-details #maintext{
+  font-size: 18px;
+}
+
+.modal-body #warm-text{
+  margin-top: 25px;
+  font-style: italic;
+  color: rgb(198, 63, 63);
+  border: 2px solid red;
+  border-radius: 10px;
+  padding:15px 6px;
+}
+

@@ -1,0 +1,63 @@
+.backcolor {
+    content: "";
+    background: #d4987e;
+    background: linear-gradient(to bottom right, rgb(204, 111, 237), rgb(224, 121, 233));
+}
+
+.backcolor .container{
+    height: 110vh;
+}
+    
+    
+    .card-registration .select-input.form-control {
+    font-size: 1rem;
+    line-height: 2.15;
+    padding-left: .75em;
+    padding-right: .75em;
+    }
+   
+
+form #ownercolume{
+    display: none;
+    
+}
+
+form #ownercolumenic{
+    display: none;
+}
+
+form #drivercolume{
+    display: none;
+    
+}
+
+form #ownercompany{
+    display: none;
+}
+
+.custom-outline {
+    border: 2px solid #0b0d0e; /* Change color and width as needed */
+           /* Adjust the radius for rounding corners */
+}
+
+.error-session{
+    position: relative;
+    top: 40px;
+    margin: 0px;
+    right: -1150px;
+    width: 360px;
+    text-align: center;
+    
+    font-weight: bold;
+    color: rgb(234, 54, 54);
+    font-size: 18px;
+    border-radius:0px;
+    animation-name:slideLeft;
+    animation-duration:1s;
+    display:block;
+    box-shadow: 2px 5px 8px #de1f28;
+}
+
+@keyframes slideLeft {
+    from{transform:translateX(90%);}
+}

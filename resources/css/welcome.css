@@ -1,0 +1,992 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0; 
+
+}
+
+/*Navigation Bar*/
+ #navbackground{
+    background-image: linear-gradient(160deg,#ae02ff 0%,#181e76 100%);
+}
+
+.row nav{
+    height: 70px;
+}
+.row nav .navbar-brand{
+    margin:0px 50px ;
+}
+
+.row nav .navbar-nav .nav-item{
+        margin-left:30px;
+        padding:5px;
+        font-weight: bold;
+        font-size:15px;
+        color:white;
+   
+}
+nav .navbar-nav .nav-item .nav-link {
+    color: white;
+}
+/*These are for Icon */
+ #main-icon {
+    display: flex;
+    position: fixed-right;
+}
+ #main-icon .icon{
+    display: flex;
+    
+}
+ #main-icon .icon #sub-icon{
+    margin-top: 10px;
+    margin-left:180px;
+    
+}
+ #main-icon #icon-nav{
+    margin-left:50px;
+}
+
+ #main-icon .icon .icon-text{
+    color: white;
+    font-weight: bold;
+   
+}
+ #main-icon .icon .navbar-text{ 
+    color: white;
+    margin-left:5px;
+}
+
+
+
+/*Media query for hidden icon and reducing there margins*/
+@media screen and (max-width: 1425px) {
+    #main-icon .icon #sub-icon{
+        margin-top: 10px;
+        margin-left:40px;
+        
+    }
+     #main-icon #icon-nav{
+        margin-left:50px;
+    }
+    #main-icon .icon .icon-text{
+        color: white;
+        font-weight: bold;
+        font-size:13px;
+       
+    }
+     #main-icon .icon .navbar-text{ 
+        color: white;
+        margin-left:5px;
+        font-size:13px;
+    }
+} 
+
+@media screen and (max-width: 1024px) {
+    #main-icon {
+        display: none; /* Hide the content on screens smaller than 768px */
+    }
+}
+
+#main-background{
+    background-image:linear-gradient(to bottom right, rgba(0, 57, 127, 0.6), rgba(96, 80, 80, 0.6)),url(/public/images/background1.jpg);
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:750px;
+   min-height: 40vh;
+   min-width: 10vh;
+     overflow: hidden;
+   
+}
+#sub-background{
+    position: relative;
+    padding-top:20px;
+    
+}
+
+#sub-background #sub-main1{
+    position: absolute;
+    bottom: -450px;
+    left: 25px;
+    z-index: 1;
+    opacity:1;
+    width: 550px;
+    animation-name:slideUp;
+    animation-duration:3s;
+}
+#sub-background #sub-main1 h1{
+    font-size:60px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 3px 3px 10px #9b9ea2;
+}
+#sub-background #sub-main1 .btn-Started{
+    width:180px;
+    height: 55px;
+    font-weight: bold;
+    background-color: #ffae02;
+    color: black;
+    border-radius: 5px;
+    border-color: #ffae02;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    transition: 0.4s all ease-in-out 0s;
+}
+#sub-background #sub-main1 .btn-Started:hover{
+    transform: translateY(5);
+}
+
+
+
+#sub-background #sub-main1 p{
+    font-size:20px;
+    
+    color: white;
+    text-shadow: 5px 3px 10px #092345;
+}
+
+@keyframes slideUp {
+    from{transform:translateY(100%);}
+}
+
+#sub-background  #sub-main2{
+    background-image:url(/public/images/Bus-mockuphalf-05.png);
+    background-size:200px 300px;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 700px;
+    height:500px;
+    position: absolute;
+    bottom: -650px;
+    right: -10px;
+    animation-name:slideLeft;
+    animation-duration:3s;
+}
+@keyframes slideLeft {
+    from{transform:translateX(100%);}
+}
+
+
+@media screen and  (max-width: 1279px) {
+    #sub-background  #sub-main2{
+       /**/
+    background-size:200px 300px;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+        position: absolute;
+        bottom: -620px;
+        right: 1px;
+        width: 600px;
+       height:500px;
+        
+    
+}
+#sub-background #sub-main1{
+    position: absolute;
+    bottom: -450px;
+    left: 25px;
+    width: 550px;
+    
+}
+}
+
+@media screen and  (max-width: 1160px) {
+    #sub-background #sub-main1{
+        position: absolute;
+        bottom: -560px;
+        left: 25px;
+        width:450px;
+       
+    }
+}
+
+@media screen and  (max-width: 1020px) {
+    #sub-background #sub-main1{
+        position: absolute;
+        bottom: -220px;
+        left: 25px;
+        width:auto;
+       
+    }
+    #sub-background  #sub-main2{
+        background-image:url(/public/images/Coach-Bus-mockup-04.png);
+    background-size:650px 400px;
+    background-position:center;
+    background-repeat: no-repeat;
+    
+        position: absolute;
+        bottom: -720px;
+        right: 90px;
+        width: 600px;
+       height:500px;
+        
+    
+}
+#sub-background #sub-main1 h1{
+    font-size:50px;
+    
+}
+}
+@media screen and  (max-width: 571px) {
+    #sub-background  #sub-main2{
+        background-image:url(/public/images/Coach-Bus-mockup-04.png);
+    background-size:450px 250px;
+    background-position:center;
+    background-repeat: no-repeat;
+    
+        position: absolute;
+        bottom: -720px;
+        right: 5px;
+        width: 600px;
+       height:500px;
+        
+    
+}
+#sub-background #sub-main1{
+    position: absolute;
+    bottom: -250px;
+    left: 25px;
+    width:auto;
+   
+}
+#sub-background #sub-main1 h1{
+    font-size:35px;
+    
+}
+.navbar #collapsibleNavbar{
+    background-image: linear-gradient(160deg,#ae02ff 0%,#181e76 100%);
+    z-index: 999;
+}
+}
+@media screen and  (max-width: 400px) {
+    #sub-background  #sub-main2{
+        background-image:url(/public/images/Coach-Bus-mockup-04.png);
+    background-size:320px 230px;
+    background-position:center;
+    background-repeat: no-repeat;
+    
+        position: absolute;
+        bottom: -720px;
+        right: 5px;
+        width: 600px;
+       height:500px;
+        
+    
+}
+#sub-background #sub-main1{
+    position: absolute;
+    bottom: -270px;
+    left: 25px;
+    width:auto;
+   
+}
+#sub-background #sub-main1 h1{
+    font-size:29px;
+    
+}
+}
+
+/* Styles for ticket boz */
+
+.ticketbook{
+    margin: auto;
+}
+.container-box{
+    border-radius:5px;
+    padding:20px;
+     margin-top:-70px; 
+     background: rgb(2,0,36);
+     background-color: #b3b5bd;
+     
+}
+.container-box .title{
+    background-image: linear-gradient(160deg,#ae02ff 0%,#181e76 100%);
+    font-weight: bold;
+    color: white;
+    
+
+   
+}
+.container-box .title i, h3{
+    margin-top: 20px;
+    text-shadow: 3px 3px 10px #a6a6a5;
+}
+.container-box .title h6{
+    margin-left: 60px;
+}
+
+.container-box .row{
+    margin-left:10px;
+    border-radius: 6px;
+    
+    background:white;
+    
+}
+
+.container-box .row .search{
+    padding: 15px;
+   
+    
+}
+
+.row .search .form-ticket{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-evenly;
+    
+    
+    
+}
+.row .search .form-ticket div input,select {
+    width:115%;
+    height:55%;
+}
+.row .search #sub-ticket{
+    margin-top:15px;
+    padding-bottom:10px;
+}
+.row .search .form-ticket div button {
+    width:115%;
+    height:80%;
+    margin-top: 23px;
+}
+/* Booking ticket media query */
+
+@media screen and  (max-width: 777px) {
+    .container-box .row{
+        
+        border-radius: 6px;
+        display: flex;
+        flex-direction: column;
+        background:white;
+        margin: auto;
+        
+    } 
+    
+    .row .search .form-ticket{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content:space-evenly;
+         
+    } 
+    .row .search .form-ticket div input,select {
+        width:100%;
+        height:55%;
+    }
+    .row .search .form-ticket div button {
+        width:100%;
+        height:80%;
+        margin-top: 23px;
+    }
+    .container-box .title i, h3{
+        margin-top: 10px;
+        text-align: center;
+        font-size:25px;
+        
+    }
+    .container-box .title h6{
+        text-align: center;
+        font-size:20px ;
+        margin-left: 40px;
+        
+        
+    }
+
+
+}
+/* Bus Service */
+.service-main-box{
+    margin-top: 400px;
+    margin-bottom:40px;
+    padding: 50px 0px;
+    
+}
+.service-box,.service-box1{
+    margin: 5px;
+    border: 1px solid red;
+    background-image: linear-gradient(160deg,#ae02ff 0%,#181e76 100%);
+}
+.service-box1{
+    margin-top: 20px;
+}
+.row .service {
+    display: flex;
+    flex-wrap: wrap;
+     justify-content: space-between;
+     margin-top:5px;
+     
+    
+    
+}
+.service .card-header,.card-footer{
+    border: 0px;
+}
+.service .card-header h3,i {
+    text-align: center;
+    margin: auto;
+    color: white;
+    
+}
+.service .card-header i {
+     margin-top: 8px;
+     margin-left:120px;
+}
+
+.service .card-body{
+    text-align:center;
+    color: white;
+}
+
+.service .card-footer {
+   margin: auto;
+}
+.service .card-footer button{
+    border: none;
+    padding:5px;
+    border-radius:5px ;
+   
+}
+.service .card-footer button a{
+    text-decoration: none; 
+    color:#272429;
+    font-weight: bold;
+}
+.service .card-footer button i{
+   text-shadow: none;
+   text-indent: 4px; 
+}
+
+.row .service-text{
+    color:black;
+}
+.row .service-text h6{
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   text-align: center;
+   font-size: 18px;
+   height: 40px;
+   font-weight: bold;
+   text-shadow: 6px 3px 10px #ffae02;
+}
+.row .service-text h2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    height: 50px;
+    text-shadow: 5px 4px 10px #ffae02;
+ }
+ .row .service-text p{
+    font-family:'cursive','consolas';
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    height: 80px;
+ }
+
+ /* Service media query */
+
+@media screen and  (max-width: 1389px) {
+    .service .card-header p {
+        margin-top: 8px;
+        margin-left:0px;
+   }
+}
+
+@media screen and  (max-width: 1409px) {
+    .service .card-header p {
+        margin-top: 8px;
+        margin-left:50px;
+   }
+}
+@media screen and  (max-width: 998px) {
+    .service .card-header i {
+        margin-top: 8px;
+        margin-left: 160px;
+   }
+}
+
+@media screen and  (max-width: 464px) {
+    .service .card-header p {
+        margin-top: 8px;
+        margin-left:-25px;
+        
+   }
+   .row .service-text p{
+    font-family:'cursive','consolas';
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    height: 120px;
+
+ }
+ 
+}
+/* image slide main */
+.slide-img{
+    margin:70px 0px;
+    margin-bottom: 5px;
+}
+
+/* .back-color{
+    background-image: linear-gradient(160deg,#d3ae1a 0%,#e7d7e5 100%); 
+} */
+.carousel-item img{
+    width:100%; 
+    height: 80%;
+}
+
+/* image slide model */
+
+.modal{
+    margin:5% auto;
+    
+}
+.modal-title{
+    margin-left: 80px;
+    color:#ffae02;
+}
+.star-rate{
+    margin-left: 140px;
+    font-size: 30px;
+}
+
+.modal-body{
+    text-align: center;
+    font-weight: bold;
+}
+
+.carousel-caption h3{
+    color:#ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    text-shadow: 5px 4px 10px #ffae02;
+}
+
+/* Media query for slide */
+@media screen and  (max-width:1410px) {
+    .modal{
+        margin-top: 40%;
+        
+    }
+    .carousel-item img{
+        width:100%; 
+        height: 70%;
+    }
+   }
+   @media screen and  (max-width:1020px) {
+    .modal{
+        margin-top:70%;
+        
+    }
+    .carousel-item img{
+        width:100%; 
+        height: 60%;
+    }
+   }
+
+   @media screen and  (max-width:774px) {
+    .modal{
+        margin-top:95%;
+        
+        
+    }
+    .carousel-item img{
+        width:120%; 
+        height: 50%;
+    }
+   }
+   @media screen and  (max-width:554px) {
+    .modal{
+        margin-top:80%;
+        
+        
+    }
+    .carousel-item img{
+        width:90%; 
+        height: 50%;
+    }
+
+    #sub-background{
+        padding-top:50px;
+        
+    }
+   }
+
+   @media screen and  (max-width:430px) {
+    .modal{
+        margin-top:120%;
+        
+        
+    }
+    .carousel-item img{
+        width:100%; 
+        height: 50%;
+    }
+   }
+   
+   
+   .bus-intro{
+    margin: 100px 0px;
+    
+    height: 100px;
+    
+   }
+
+   .bus-intro .container{
+    padding: 10px;
+    
+   }
+
+
+.bus-intro .container .row{
+    padding: 10px;
+    font-size: 16px;
+    
+    
+   }
+   .row .text-row h1{
+    color: #ae02ff;
+    font-weight: bold;
+    text-shadow: 5px 4px 10px #d1d0ce;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   }
+.bus-det{
+    display: flex;
+   justify-content: space-evenly;
+   height:250px ;
+
+}
+.bus-det .bus-increment{
+    padding: 2px;
+    width: 270px;
+    margin: auto;
+
+    
+}
+
+.bus-det .bus-increment .num {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #ffae02;
+
+}
+.bus-det .bus-increment h4{
+    font-weight: bold;
+    
+}
+
+   .img-container{
+    position: relative;
+    width: fit-content;
+    top: -25px;
+    background-image: linear-gradient(215deg,#ae02ff 0%,#ffae02 100%);
+    
+    
+   }
+   .img-container .sub-img-container{
+    position: relative;
+    top: -15px;
+    right:-20px;
+    width:fit-content;
+    padding: 5px;
+     
+   }
+   .img-container .sub-img-container IMG{
+    border-radius: 5px;
+    width: 100%;
+    height: 100%;
+   }
+   
+   @media screen and  (max-width:1009px) {
+    .row{
+        display: flex;
+        flex-direction:row;
+    }
+    .img-container .sub-img-container IMG{
+        border-radius: 5px;
+        width: 120%;
+        height: 85%;
+       }
+       .bus-det{
+        display: flex;
+       justify-content: space-evenly;
+       height:150px ;
+    
+    }
+    
+   .img-container{
+    position: relative;
+    width: 90%;
+    top: -5px;
+    background-image: linear-gradient(215deg,#ae02ff 0%,#ffae02 100%);
+    
+    
+   }
+   .img-container .sub-img-container{
+    position: relative;
+    top: -15px;
+    right:-20px;
+    width:fit-content;
+    padding: 5px;
+     
+   }
+   /* service hieght increse */
+   .service-main-box{
+    margin-top: 650px;
+    margin-bottom: 40px;
+    padding: 50px 0px;
+    
+}
+   }
+
+   @media screen and  (max-width:767px) {
+    .img-container{
+        position: relative;
+        width: fit-content;
+        top: -5px;
+        right: 40px;
+        background-image: linear-gradient(215deg,#ae02ff 0%,#ffae02 100%);
+        
+        
+       }
+       .img-container .sub-img-container{
+        position: relative;
+        top: -15px;
+        right:-15px;
+        width:fit-content;
+        padding: 5px;
+         
+       }
+       .img-container .sub-img-container IMG{
+        border-radius: 5px;
+        width: 120%;
+        height: 85%;
+       }
+       
+   }
+
+   @media screen and  (max-width:601px) {
+    .img-container{
+        position: relative;
+        width: fit-content;
+        top: -5px;
+        right: -5px;
+        background-image: linear-gradient(215deg,#ae02ff 0%,#ffae02 100%);
+        
+        
+       }
+       .img-container .sub-img-container{
+        position: relative;
+        top: -15px;
+        right:-15px;
+        width:fit-content;
+        padding: 5px;
+         
+       }
+       .img-container .sub-img-container IMG{
+        border-radius: 5px;
+        width: 120%;
+        height: 60%;
+       }
+          /* service hieght increse */
+   .service-main-box{
+    margin-top: 550px;
+    margin-bottom: 40px;
+    padding: 50px 0px;
+    
+}
+   }
+
+   @media screen and  (max-width:431px) {
+    .bus-det .bus-increment h4{
+        font-weight: bold;
+        font-size:16px;
+        
+    }
+        /* service height  increse */
+        .service-main-box{
+            margin-top: 500px;
+            margin-bottom: 40px;
+            padding: 50px 0px;
+    
+}
+
+   }
+
+   @media screen and  (max-width:400x) {
+    .bus-det .bus-increment h4{
+        font-weight: bold;
+        font-size:15px;
+        
+    }
+    .row .text-row h1{
+        font-size:15px;
+       }
+      
+     
+   }
+
+   /* Bus Information */
+   .bus-info{
+      margin-bottom: 100px;
+   }
+
+   .bus-info .container{
+    padding:10px; 
+   }
+   .bus-info .container .main-textbox1{
+    margin-top: 40px;
+   }
+   .bus-info .container .main-textbox1 .text-infobox {
+    padding: 10px;
+    margin-top:50px;
+     box-shadow: 16px 14px 20px #1b1a1a;
+    border: 2px solid rgb(24, 25, 22);
+   }
+
+   .bus-info .container .main-textbox1 .text-infobox form{
+    padding-top: 10px;
+    margin-top:5px;
+    font-size:15px;
+    font-weight: bold;
+   }
+
+   .bus-info .container .main-textbox1 .text-infobox h4{
+    background-color: #ffae02;
+    padding:5px 15px;
+   }
+
+
+   .bus-info .container .main-textbox1 .text-infobox form input,#comment{
+    border: 1px solid black;
+   }
+
+   .bus-info .container .main-textbox1 .text-infobx{
+    color: #092345;
+  }
+
+.bus-info .container .main-textbox1 .text-infobox form .btn{
+     padding:5px 45px;
+   }
+
+ 
+   .bus-info .container .main-textbox2 .card{
+    margin:30px;
+    border-radius:0px;
+    border: none;
+    
+   }
+
+   .bus-info .container .main-textbox2 .card{
+      background-color: rgb(250, 245, 245);
+  }
+ 
+  .bus-info .container .main-textbox2 .card .accordion-button{
+    text-decoration: none;
+    text-align: left;
+    width:100%;
+    border: none;
+    color: #070606;
+    transition: 0.3s;
+    
+  }
+
+.accordion-button::after{
+    content: "";
+    background-color:white;
+    border-radius:3px;
+    color: #070606;
+    transition: .5s !important;
+}
+
+  
+.bus-info .container .main-textbox2  .accordion-button:hover{
+    background-image: linear-gradient(160deg,#181e76 0%,#ae02ff 100%);
+    color: hsl(0, 0%, 100%);
+}
+
+.footermain-background{
+    background-image: url(/public/images/bus-lane.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.footersub-background{
+    background-color: transparent;
+    background-image: linear-gradient(180deg, #181E76E8 30%, #191919 100%);
+    opacity: 1;
+   
+    height: 50%;
+    width: 100%;
+   
+}
+
+.footermain-background .footersub-background .row p a{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    transition: 0.3;
+    text-decoration: none;
+    color: white;
+
+}
+
+.footermain-background .footersub-background .row p a:hover{
+    color: #ffae02;
+
+}
+
+hr{
+    font-size: 5px;
+}
+#footer-info{
+    font-size: 19px;
+    font-weight: bold;
+    color: #ffae02;
+}
+
+@media screen and  (max-width: 781px) {
+    .footersub-background{
+        height: 100%;
+        width: 100%;
+
+    }
+    .footermain-background .footersub-background .row p a{
+        text-align: justify;
+    }
+}
+@media screen and  (max-width: 561px) {
+    
+    .footermain-background .footersub-background .row #footer-grid{
+        right: -170px;
+        position: relative;
+    }
+}
+@media screen and  (max-width: 497px) {
+    
+    .footermain-background .footersub-background .row #footer-grid{
+        right: -10px;
+        position: relative;
+    }
+    #sub-background{
+        position: relative;
+        padding-top:80px;
+        
+    }
+}
+
+
+@media screen and  (max-width: 412px) {
+    .footersub-background{
+        height: 130%;
+        width: 100%;
+
+    }
+    #sub-background{
+        position: relative;
+        padding-top:80px;
+        
+    }
+}

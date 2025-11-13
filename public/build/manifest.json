@@ -1,0 +1,105 @@
+{
+  "public/images/Bus-mockuphalf-05.png": {
+    "file": "assets/Bus-mockuphalf-05-BDPZGmrq.png",
+    "src": "public/images/Bus-mockuphalf-05.png"
+  },
+  "public/images/Coach-Bus-mockup-04.png": {
+    "file": "assets/Coach-Bus-mockup-04-BhuHBew2.png",
+    "src": "public/images/Coach-Bus-mockup-04.png"
+  },
+  "public/images/background1.jpg": {
+    "file": "assets/background1-CsRnHBld.jpg",
+    "src": "public/images/background1.jpg"
+  },
+  "public/images/bus-lane.jpg": {
+    "file": "assets/bus-lane-scjG6axj.jpg",
+    "src": "public/images/bus-lane.jpg"
+  },
+  "resources/css/SeatCheck.css": {
+    "file": "assets/SeatCheck-BUf5v9k-.css",
+    "src": "resources/css/SeatCheck.css",
+    "isEntry": true
+  },
+  "resources/css/SeatReservationpsnger.css": {
+    "file": "assets/SeatReservationpsnger-zFTiUbBp.css",
+    "src": "resources/css/SeatReservationpsnger.css",
+    "isEntry": true
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-DvIdd1tp.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/css/dashboard.css": {
+    "file": "assets/dashboard-C0o8sXhk.css",
+    "src": "resources/css/dashboard.css",
+    "isEntry": true
+  },
+  "resources/css/drivedashboard.css": {
+    "file": "assets/drivedashboard-CZPDFbp2.css",
+    "src": "resources/css/drivedashboard.css",
+    "isEntry": true
+  },
+  "resources/css/livepayment.css": {
+    "file": "assets/livepayment-BNdjpFkj.css",
+    "src": "resources/css/livepayment.css",
+    "isEntry": true
+  },
+  "resources/css/register.css": {
+    "file": "assets/register-tOY1xszP.css",
+    "src": "resources/css/register.css",
+    "isEntry": true
+  },
+  "resources/css/setSchdule.css": {
+    "file": "assets/setSchdule-Cuh7XtdG.css",
+    "src": "resources/css/setSchdule.css",
+    "isEntry": true
+  },
+  "resources/css/welcome.css": {
+    "file": "assets/welcome-DinqMq4m.css",
+    "src": "resources/css/welcome.css",
+    "isEntry": true
+  },
+  "resources/js/SeatReservationPsnger.js": {
+    "file": "assets/SeatReservationPsnger-ZzUwAWJS.js",
+    "name": "SeatReservationPsnger",
+    "src": "resources/js/SeatReservationPsnger.js",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-qOV38fvU.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/dashboard.js": {
+    "file": "assets/dashboard-CkYaXXH3.js",
+    "name": "dashboard",
+    "src": "resources/js/dashboard.js",
+    "isEntry": true
+  },
+  "resources/js/livepayment.js": {
+    "file": "assets/livepayment-CREDyUaq.js",
+    "name": "livepayment",
+    "src": "resources/js/livepayment.js",
+    "isEntry": true
+  },
+  "resources/js/register.js": {
+    "file": "assets/register-DxZE-7iq.js",
+    "name": "register",
+    "src": "resources/js/register.js",
+    "isEntry": true
+  },
+  "resources/js/setpaymentcheck.js": {
+    "file": "assets/setpaymentcheck-BPo6mzJV.js",
+    "name": "setpaymentcheck",
+    "src": "resources/js/setpaymentcheck.js",
+    "isEntry": true
+  },
+  "resources/js/welcome.js": {
+    "file": "assets/welcome-C4JbTFPp.js",
+    "name": "welcome",
+    "src": "resources/js/welcome.js",
+    "isEntry": true
+  }
+}

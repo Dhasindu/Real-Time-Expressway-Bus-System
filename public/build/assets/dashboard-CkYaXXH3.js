@@ -1,0 +1,1 @@
+const e=document.querySelector("nav"),c=document.querySelectorAll(".menu-icon"),o=document.querySelector(".overlay");c.forEach(n=>{n.addEventListener("click",()=>{e.classList.toggle("open")})});o.addEventListener("click",()=>{e.classList.remove("open")});
